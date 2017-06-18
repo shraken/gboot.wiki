@@ -17,6 +17,7 @@ type `mask flash`
 ## Building gflash.
 
 `mkdir build`
+
 `cmake ..`
 
 On MacOS and Linux systems this produce a Makefile and you can build the binary with `make`.  On Windows systems this produces a Visual Studio project file that you can open and build.  
