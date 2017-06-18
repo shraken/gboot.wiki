@@ -5,8 +5,16 @@
 
 ## Cloning the repo.
 
+`git clone https://github.com/shraken/gboot.git`
+
 ## Building gboot and gflash
+
+see [Build and Flash Instructions](https://github.com/shraken/gboot/wiki/Build-and-Flash-Instructions)
 
 ## Flashing the bootloader to the target.
 
+see [Build and Flash Instructions](https://github.com/shraken/gboot/wiki/Build-and-Flash-Instructions)
+
 ## Building a sample bootloadable image and flashing.
+
+see [https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware](Building bootloadable firmware)
