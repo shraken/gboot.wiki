@@ -17,4 +17,4 @@ see [Build and Flash Instructions](https://github.com/shraken/gboot/wiki/Build-a
 
 ## Building a sample bootloadable image and flashing.
 
-see [https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware](Building bootloadable firmware)
+see [https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware](https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware)
