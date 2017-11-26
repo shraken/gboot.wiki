@@ -30,7 +30,7 @@ vagrant ssh
 
 This will drop you in a terminal on the Ubuntu virtual machine from which you can build and flash. 
 
-To build and flash the `gboot` firmware for the F380 type with 64 kB ROM size execute the following.  See [gboot/ReadMe.txt](gboot/ReadMe.txt) for different build flags.
+To build and flash the `gboot` firmware for the F380 type with 64 kB ROM size execute the following.  See [gboot/ReadMe.txt](https://github.com/shraken/gboot/blob/master/gboot/ReadMe.txt) for different build flags.
 ```
 cd /vagrant/gboot
 make FLASH_SIZE=64 VARIANT=F38x
