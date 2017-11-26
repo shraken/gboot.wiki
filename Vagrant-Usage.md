@@ -10,6 +10,8 @@ projects.  Additionally, the vagrant box provides USB pass through and mounts th
 
 [Vagrant](https://www.vagrantup.com/downloads.html)
 
+[SEGGER JLink Linux x64](https://www.segger.com/downloads/jlink)
+
 The VirtualBox Extension Pack is required for USB 2.0/3.0 devices.  Close the VirtualBox application before executing the below commands.  On Windows systems, just open the *.vbox-extpack file.
 
 ```shell
@@ -17,6 +19,8 @@ wget http://download.virtualbox.org/virtualbox/5.2.2/Oracle_VM_VirtualBox_Extens
 open -W Oracle_VM_VirtualBox_Extension_Pack-5.2.2-119230.vbox-extpack
 rm Oracle_VM_VirtualBox_Extension_Pack-5.2.2-119230.vbox-extpack
 ```
+
+*NOTE: You must fill out the info form and download the latest JLink Linux x64 software package from SEGGER with the above link to flash the gboot bootloader project for the first time.  Alternatively, you can copy the hex file to a native OS and program using traditional SiLabs 8-bit USB debug adapters.
 
 ## Build and Flashing It
 
