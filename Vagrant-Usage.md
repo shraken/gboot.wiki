@@ -44,3 +44,11 @@ cd build
 cmake ..
 make
 ```
+
+## Cleanup
+
+You can turn off and remove the Vagrant box by issuing the follow from the native shell.
+```
+vagrant halt
+vagrant destroy -f
+```
