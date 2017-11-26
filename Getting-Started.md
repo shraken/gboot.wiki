@@ -1,6 +1,6 @@
 1. Cloning the repo.
-2. Building gboot and gflash.  
-3. Flashing the bootloader to the target.
+2. Follow the Vagrant instructions for building, flashing, and using the bootload utility.
+3. Alternatively, follow the traditional instructions for building and flashing on native OS.
 4. Building a sample bootloadable image and flashing.
 
 ## Cloning the repo.
@@ -21,6 +21,6 @@ see [Build and Flash Instructions](https://github.com/shraken/gboot/wiki/Build-a
 
 see [Build and Flash Instructions](https://github.com/shraken/gboot/wiki/Build-and-Flash-Instructions)
 
-### Building a sample bootloadable image and flashing.
+## Building a sample bootloadable image and flashing.
 
 see [https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware](https://github.com/shraken/gboot/wiki/Building-bootloadable-firmware)
