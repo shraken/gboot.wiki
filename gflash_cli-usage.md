@@ -1,6 +1,5 @@
-1. 
-2. Querying the device for information.
-3. Using the program function to upload a bootloadable image.
+1. Querying the device for information.
+2. Using the program function to upload a bootloadable image.
 
 ## gflash usage
 
