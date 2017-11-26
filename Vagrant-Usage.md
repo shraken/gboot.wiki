@@ -4,13 +4,10 @@ projects.  Additionally, the vagrant box provides USB pass through and mounts th
 
 ## Requirements
 
-[VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-
-[VirtualBox Extension Pack](http://download.virtualbox.org/virtualbox/5.2.2/Oracle_VM_VirtualBox_Extension_Pack-5.2.2-119230.vbox-extpack)
-
-[Vagrant](https://www.vagrantup.com/downloads.html)
-
-[SEGGER JLink Linux x64](https://www.segger.com/downloads/jlink)
+1. [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+2. [VirtualBox Extension Pack](http://download.virtualbox.org/virtualbox/5.2.2/Oracle_VM_VirtualBox_Extension_Pack-5.2.2-119230.vbox-extpack)
+3. [Vagrant](https://www.vagrantup.com/downloads.html)
+4. [SEGGER JLink Linux x64](https://www.segger.com/downloads/jlink)
 
 The VirtualBox Extension Pack is required for USB 2.0/3.0 devices.  Close the VirtualBox application before executing the below commands.  On Windows systems, just open the *.vbox-extpack file.
 
