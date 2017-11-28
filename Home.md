@@ -33,3 +33,4 @@ Gabriele Gorla of gglabs.us published the [ gboot-0.29](http://gglabs.us/node/29
  * replace gflash Makefile w/ a CMake build system.
  * modify gboot Makefile to support JLink for C2 flashing.
  * replace srec_cat commands to set core parameters with a python script `set_gboot_params.py`.
+ * use a vagrant VM for building and flashing
